@@ -36,15 +36,6 @@ education:
       Programme 38.04.01 "World Economy"
 
 experience:
-  - role: Technical Account Manager (B2B Fintech Product)
-    org: Stardust
-    start: 2025-08-01
-    end: 2025-10-31
-    summary: |
-      Collected and formalised client requirements into development tasks,
-      ran functional testing and verified integrations. Analysed user reports
-      and identified recurring failures. Supported the platform for 12 clients
-      and reduced repeat requests by 80%.
   - role: Learning Support Engineer
     org: AltED
     start: 2020-09-01
@@ -101,7 +92,7 @@ awards:
       Second place in a hackathon on applying artificial intelligence
       to financial market problems.
     icon: hero/trophy
-  - title: Nornickel AI Science Hack --- science track
+  - title: Nornickel AI Science Hack --- 32nd place
     awarder: Nornickel
     date: "2026-07-05"
     summary: |
