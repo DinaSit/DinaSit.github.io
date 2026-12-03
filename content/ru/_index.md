@@ -35,7 +35,7 @@ sections:
         shape: circle # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: 'О чём этот сайт'
+      title: 'О чем этот сайт'
       subtitle: ''
       text: |-
         Здесь я собираю то, чем занимаюсь: системное программирование
